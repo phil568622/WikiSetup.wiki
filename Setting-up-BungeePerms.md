@@ -45,3 +45,7 @@ You need to have MySQL installed on your Server
    5. "FLUSH PRIVILEGES;"
 
 4.Now go to "#2 - Configuring"
+
+
+### 2. Configuring
+
